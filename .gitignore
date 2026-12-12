@@ -1,0 +1,15 @@
+# Compiled Java binaries
+bin/
+*.class
+
+# Package / archive files
+*.jar
+*.war
+*.ear
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+hs_err_pid*
