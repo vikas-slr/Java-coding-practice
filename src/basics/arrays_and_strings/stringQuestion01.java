@@ -17,14 +17,14 @@ public class stringQuestion01 {
         String capA = capitalize(a);    // calls the capatilize function.
         String capB = capitalize(b);
         
-        System.out.println(LenghtSum);                      // printing statements
+        System.out.println(LenghtSum);                      // print statements...
         System.out.println((isLarger)?"Yes" : "No");
         System.out.println(capA+" "+ capB);
 
         sc.close();
     }
 
-    static String capitalize(String s) {                     // this function  will capatlize first character and return it . 
+    static String capitalize(String s) {                     // this function  will capatlize first character (at index 0) of the string and return it . 
         if (s == null || s.isEmpty()) {                   // prevents NullPointerException
             return s;
         }
