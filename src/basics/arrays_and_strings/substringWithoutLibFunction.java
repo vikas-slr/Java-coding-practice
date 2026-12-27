@@ -16,5 +16,6 @@ public class substringWithoutLibFunction {
             a += S.charAt(i);    //concanate each character at index i to string a.
         }
         System.out.println(a);
+        in.close();
     }
-}
+}                 
