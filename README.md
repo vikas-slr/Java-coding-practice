@@ -5,8 +5,8 @@
 **A structured collection of Core Java fundamentals, Pattern challenges, and Data Structures & Algorithms practice problems.**
 
 ![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Files](https://img.shields.io/badge/Programs-40%20Classes-2ea44f?style=for-the-badge)
-![Packages](https://img.shields.io/badge/Packages-9%20Modules-0366d6?style=for-the-badge)
+![Files](https://img.shields.io/badge/Programs-46%20Classes-2ea44f?style=for-the-badge)
+![Packages](https://img.shields.io/badge/Packages-10%20Modules-0366d6?style=for-the-badge)
 ![IDE](https://img.shields.io/badge/IDE-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 [Explore Tracks](#-learning-map) • [Interactive Index](#-interactive-problem--code-index) • [Run Locally](#-quick-start) • [Conventions](#-conventions)
@@ -19,15 +19,16 @@
 
 ```mermaid
 flowchart LR
-    A["☕ Core Java (25)"] --> A1["fundamentals (5)"]
+    A["☕ Core Java (31)"] --> A1["fundamentals (7)"]
     A --> A2["conditionals (8)"]
     A --> A3["math_and_loops (6)"]
-    A --> A4["arrays_and_strings (3)"]
-    A --> A5["patterns (3)"]
+    A --> A4["arrays_arraylist (3)"]
+    A --> A5["strings (4)"]
+    A --> A6["patterns (3)"]
 
     B["🧠 Data Structures & Algorithms (15)"] --> B1["arrays (4)"]
     B --> B2["sorting (3)"]
-    B --> B3["math (7)"]
+    B --> B3["maths (7)"]
     B --> B4["recursion (1)"]
 
     A --> B
@@ -39,9 +40,9 @@ flowchart LR
 
 | Track | Package Root | Modules | Programs | Focus Areas |
 | :--- | :--- | :---: | :---: | :--- |
-| **Core Java** | [`src/basics`](src/basics) | 5 | 25 | I/O, Control Flow, Loops, Strings, Pattern Printing |
+| **Core Java** | [`src/basics`](src/basics) | 6 | 31 | I/O, Control Flow, Loops, Arrays & ArrayList, Strings, Pattern Printing |
 | **Data Structures & Algorithms** | [`src/dsa`](src/dsa) | 4 | 15 | Arrays, Searching, Sorting, Number Theory, Recursion |
-| **Total** | **`src/`** | **9** | **40** | **Compiles cleanly with `javac` into `bin/`** |
+| **Total** | **`src/`** | **10** | **46** | **Compiles cleanly with `javac` into `bin/`** |
 
 ---
 
@@ -50,7 +51,7 @@ flowchart LR
 > Click any section below to expand its full file index and jump straight to the source code.
 
 <details open>
-<summary><b>1. ☕ Core Java — <code>basics</code> (25 classes across 5 packages)</b></summary>
+<summary><b>1. ☕ Core Java — <code>basics</code> (31 classes across 6 packages)</b></summary>
 
 ### 🔹 Fundamentals — [`src/basics/fundamentals`](src/basics/fundamentals)
 | Class | Topic | Source |
@@ -60,6 +61,8 @@ flowchart LR
 | `StudentDetailsInput` | Reading full-line student name, section, and roll number | [StudentDetailsInput.java](src/basics/fundamentals/StudentDetailsInput.java) |
 | `OctalLiteralDemo` | Octal literal (`05`) arithmetic behavior in Java | [OctalLiteralDemo.java](src/basics/fundamentals/OctalLiteralDemo.java) |
 | `PalindromeImportDemo` | Cross-package import demo calling `PalindromeNumber` | [PalindromeImportDemo.java](src/basics/fundamentals/PalindromeImportDemo.java) |
+| `compile_time_strriping` | Underscore separators in numeric literals (Java 7+) | [compile_time_strriping.java](src/basics/fundamentals/compile_time_strriping.java) |
+| `postIncrimentOperator` | Post-increment self-assignment behavior (`x = x++`) | [postIncrimentOperator.java](src/basics/fundamentals/postIncrimentOperator.java) |
 
 ### 🔹 Conditionals — [`src/basics/conditionals`](src/basics/conditionals)
 | Class | Topic | Source |
@@ -83,12 +86,20 @@ flowchart LR
 | `PrimeNumberCounter` | Counting prime numbers below $n$ | [PrimeNumberCounter.java](src/basics/math_and_loops/PrimeNumberCounter.java) |
 | `FactorialRecursion` | Recursive factorial helper class | [FactorialRecursion.java](src/basics/math_and_loops/FactorialRecursion.java) |
 
-### 🔹 Arrays & Strings — [`src/basics/arrays_and_strings`](src/basics/arrays_and_strings)
+### 🔹 Arrays & ArrayList — [`src/basics/arrays_arraylist`](src/basics/arrays_arraylist)
 | Class | Topic | Source |
 | :--- | :--- | :--- |
-| `ArraySum` | Dynamic array input and element sum | [ArraySum.java](src/basics/arrays_and_strings/ArraySum.java) |
-| `StringPalindrome` | String palindrome check using `StringBuilder.reverse()` | [StringPalindrome.java](src/basics/arrays_and_strings/StringPalindrome.java) |
-| `DefangingIPAddress` | Defanging an IPv4 address using `StringBuilder` (`.` → `[.]`) | [DefangingIPAddress.java](src/basics/arrays_and_strings/DefangingIPAddress.java) |
+| `ArraySum` | Dynamic array input and element sum | [ArraySum.java](src/basics/arrays_arraylist/ArraySum.java) |
+| `arraylist_basic` | Collecting alternate array elements into an `ArrayList` | [arraylist_basic.java](src/basics/arrays_arraylist/arraylist_basic.java) |
+| `Array_with_All_Palindromes` | Checking whether every element in an array is a palindrome | [Array_with_All_Palindromes.java](src/basics/arrays_arraylist/Array_with_All_Palindromes.java) |
+
+### 🔹 Strings — [`src/basics/strings`](src/basics/strings)
+| Class | Topic | Source |
+| :--- | :--- | :--- |
+| `StringPalindrome` | String palindrome check using `StringBuilder.reverse()` | [StringPalindrome.java](src/basics/strings/StringPalindrome.java) |
+| `DefangingIPAddress` | Defanging an IPv4 address using `StringBuilder` (`.` → `[.]`) | [DefangingIPAddress.java](src/basics/strings/DefangingIPAddress.java) |
+| `stringQuestion01` | Sum of lengths, lexicographical comparison, and capitalizing first letter | [stringQuestion01.java](src/basics/strings/stringQuestion01.java) |
+| `substringWithoutLibFunction` | Extracting a substring range without using `String.substring()` | [substringWithoutLibFunction.java](src/basics/strings/substringWithoutLibFunction.java) |
 
 ### 🔹 Patterns — [`src/basics/patterns`](src/basics/patterns)
 | Class | Topic | Source |
@@ -117,16 +128,16 @@ flowchart LR
 | `CycleSortProblems` | Missing Number & Find All Disappeared Numbers using Cycle Sort | [CycleSortProblems.java](src/dsa/sorting/CycleSortProblems.java) |
 | `SortArrayByParity` | Partitioning even/odd elements using bubble pass and two pointers | [SortArrayByParity.java](src/dsa/sorting/SortArrayByParity.java) |
 
-### 🔹 Math & Number Theory — [`src/dsa/math`](src/dsa/math)
+### 🔹 Math & Number Theory — [`src/dsa/maths`](src/dsa/maths)
 | Class | Highlights | Source |
 | :--- | :--- | :--- |
-| `SieveOfEratosthenes` | Optimized prime counting up to $\sqrt{n}$ | [SieveOfEratosthenes.java](src/dsa/math/SieveOfEratosthenes.java) |
-| `ReverseInteger` | Digit reversal with 32-bit signed integer overflow check | [ReverseInteger.java](src/dsa/math/ReverseInteger.java) |
-| `PalindromeNumber` | Integer palindrome validation without string conversion | [PalindromeNumber.java](src/dsa/math/PalindromeNumber.java) |
-| `HappyNumber` | Digit-square sum cycle detection (`1` or `4`) | [HappyNumber.java](src/dsa/math/HappyNumber.java) |
-| `ThreeDivisors` | Checking whether a number has exactly three divisors | [ThreeDivisors.java](src/dsa/math/ThreeDivisors.java) |
-| `AlternatingDigitSum` | Alternating sign digit sum problem template | [AlternatingDigitSum.java](src/dsa/math/AlternatingDigitSum.java) |
-| `SubtractProductAndSum` | Product of digits minus sum of digits (`O(log N)` time, `O(1)` space) | [SubtractProductAndSum.java](src/dsa/math/SubtractProductAndSum.java) |
+| `SieveOfEratosthenes` | Optimized prime counting up to $\sqrt{n}$ | [SieveOfEratosthenes.java](src/dsa/maths/SieveOfEratosthenes.java) |
+| `ReverseInteger` | Digit reversal with 32-bit signed integer overflow check | [ReverseInteger.java](src/dsa/maths/ReverseInteger.java) |
+| `PalindromeNumber` | Integer palindrome validation without string conversion | [PalindromeNumber.java](src/dsa/maths/PalindromeNumber.java) |
+| `happyNumber` | Digit-square sum cycle detection (`1` or `4`) | [happyNumber.java](src/dsa/maths/happyNumber.java) |
+| `ThreeDivisors` | Checking whether a number has exactly three divisors | [ThreeDivisors.java](src/dsa/maths/ThreeDivisors.java) |
+| `AlternatingDigitSum` | Alternating sign digit sum problem template | [AlternatingDigitSum.java](src/dsa/maths/AlternatingDigitSum.java) |
+| `SubtractProductAndSum` | Product of digits minus sum of digits (`O(log N)` time, `O(1)` space) | [SubtractProductAndSum.java](src/dsa/maths/SubtractProductAndSum.java) |
 
 ### 🔹 Recursion — [`src/dsa/recursion`](src/dsa/recursion)
 | Class | Highlights | Source |
@@ -141,7 +152,7 @@ flowchart LR
 
 ### Prerequisites
 - **JDK 17+** (or any modern JDK)
-- **VS Code** with the *Extension Pack for Java* (optional — `.vscode/settings.json` is pre-configured)
+- **VS Code** with the *Extension Pack for Java* (optional)
 
 ### Compile All Packages
 ```bash
