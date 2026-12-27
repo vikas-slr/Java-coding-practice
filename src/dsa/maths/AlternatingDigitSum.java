@@ -32,7 +32,7 @@ Explanation: (+8) + (-8) + (+6) + (-9) + (+9) + (-6) = 0.
 Constraints:
 
 1 <= n <= 109 */
-package dsa.math;
+package dsa.maths;
 
 
 public class AlternatingDigitSum {

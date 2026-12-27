@@ -1,6 +1,6 @@
 package basics.fundamentals;
 
-import dsa.math.*;
+import dsa.maths.*;
 
 public class PalindromeImportDemo {
     public static void main(String[] args) {

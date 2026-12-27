@@ -1,4 +1,4 @@
-package dsa.math;
+package dsa.maths;
 
 // Time Complexity: O(log N)
 // Space Complexity: O(1)

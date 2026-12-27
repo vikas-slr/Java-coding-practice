@@ -1,4 +1,4 @@
-package dsa.math;
+package dsa.maths;
 
 /*202. Happy Number
 Easy
@@ -31,7 +31,7 @@ Input: n = 2
 Output: false
 */
 
-public class HappyNumber {
+public class happyNumber {
      public static void main(String[] args) {
         boolean ans = HappyNumber(7);
         System.out.println(ans);

@@ -1,4 +1,4 @@
-package dsa.math;
+package dsa.maths;
 public class ReverseInteger {
     public static void main(String[] args) {
       int y = print();
